@@ -4,3 +4,5 @@
 .completeView,.completeView *{-webkit-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none}
 .completeView img{pointer-events:none;-webkit-user-drag:none}
 @media print{.completeView{display:none!important}}
+.navSep{margin:14px 4px 4px;padding-top:10px;border-top:1px solid #dfe5ee;font-size:13px;color:#66758a;font-weight:bold}@media(max-width:800px){.navSep{display:none}}
+nav button.locked{color:#9aa5b4;cursor:not-allowed;background:transparent;font-weight:normal}.courseCard.locked{cursor:default;color:#9aa5b4;background:#f0f2f5}.courseCard.locked h3{color:#9aa5b4}.courseCard.locked:hover{border-color:#e2e7ef;transform:none}
